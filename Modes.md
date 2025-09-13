@@ -41,7 +41,7 @@ description = "My custom Mode!"
 Any key is accepted here - See the [Parameters](Parameters) section for more
 info.
 
-Keys defined here can be used as [Replacements](Parameters#replacements) for
+Keys defined here can be used as [Replacements](Parameters#-replacements) for
 values within [`conditions`](#conditions) and
 [`overrides`](#overridessourcename)
 
