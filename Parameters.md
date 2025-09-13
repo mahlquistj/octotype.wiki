@@ -130,7 +130,7 @@ time_limit = {
     default = 30
 }
 
-# Override some parameter in the "Programming" source parameters
+# Override some parameters in the "Programming" source parameters
 [overrides."Programming"]
 mode = "Functions"
 amount = "{functions_amount}" # Replace with this modes parameter
