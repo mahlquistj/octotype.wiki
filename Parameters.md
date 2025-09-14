@@ -42,9 +42,9 @@ A boolean.
 "<param>" = true
 ```
 
-## Number
+## Int
 
-A number - This cannot be changed by the user (Use [Range](#range) instead, if
+An integer - This cannot be changed by the user (Use [Range](#range) instead, if
 needed)
 
 ```toml
