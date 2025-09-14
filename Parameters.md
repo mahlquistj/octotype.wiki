@@ -63,7 +63,7 @@ instead, if needed)
 # 🔄 Replacements
 
 Parameters exist for one reason only: To make an interface for the user to
-customize the default values of a mode.
+customize the default values of a [Source](Sources).
 
 Every parameter can be used as a replacement in certain places of a
 [Source](Sources#parameters) or [Mode](Modes#parameters).
@@ -72,10 +72,10 @@ A Replacement is defined by a `String` which looks like so:
 `"{<parameter_key>}"` - This will translate into the final value of the
 `parameter_key`
 
-A simple example of how this is used would look like so:
+An example of how this is used would look like so:
 
 ```toml
-# File: <OCTOTYPE_CONFIG_DIR>/modes/programming.toml
+# File: <OCTOTYPE_CONFIG_DIR>/sources/programming.toml
 [meta]
 name = "Programming"
 description = "Generates common code-patterns from some languages"
