@@ -8,6 +8,14 @@ and outputs some words for the user to type.
 
 Sources are loaded from `<OCTOTYPE_CONFIG_DIG>/sources/<source>.toml`.
 
+> [!WARNING]
+>
+> Beware when using Sources made by other people. Sources execute commands directly on your PC,
+> and could potentially be malicious!
+>
+> Make sure you read and understand what a Source is executing before using it!
+> 
+
 ## 🏗️File structure
 
 ```
