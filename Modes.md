@@ -8,6 +8,8 @@ elapsed.
 
 Modes are loaded from `<OCTOTYPE_CONFIG_DIR>/modes/<mode>.toml`.
 
+Official maintained modes can be found [in the repo](https://github.com/mahlquistj/octotype/tree/main/modes)
+
 ## 🏗️File structure
 
 ```toml
