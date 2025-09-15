@@ -47,11 +47,12 @@ values within [`conditions`](#conditions) and
 
 ### `conditions`
 
-| option          | type                    | description                                                                               |
-| --------------- | ----------------------- | ----------------------------------------------------------------------------------------- |
-| time            | `int` or `Replacement`  | Optional: The max time allowed (in seconds)                                               |
-| words_typed     | `int` or `Replacement`  | Optional: The amount of completed words needed                                            |
-| allow_deletions | `bool` or `Replacement` | Optional (Defaults to `true`): Wether to allow the user to delete characters while typing |
+| option          | type                    | description                                                                                      |
+| --------------- | ----------------------- | ------------------------------------------------------------------------------------------------ |
+| time            | `int` or `Replacement`  | Optional: The max time allowed (in seconds)                                                      |
+| words_typed     | `int` or `Replacement`  | Optional: The amount of completed words needed                                                   |
+| allow_deletions | `bool` or `Replacement` | Optional (Defaults to `true`): Wether to allow the user to delete characters while typing        |
+| allow_errors    | `bool` or `Replacement` | Optional (Defaults to `true`): Wether the session should end if the user types a character wrong |
 
 ### `overrides."<source_name>"`
 
