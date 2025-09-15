@@ -20,7 +20,9 @@ configuration folder for your system:
 | MacOS   | `$HOME/Library/Application Support/com.Mahlquist.OctoType/config.toml`          |
 | Windows | `%AppData%\OctoType\config\config.toml`                                         |
 
-The configuration location can also be specified with the `-c <path>` flag
+The configuration location can also be specified with the `-c <path>` flag.
+
+Some official themes can be found [in the repo](https://github.com/mahlquistj/octotype/tree/main/themes)
 
 ## 📘 Default settings
 

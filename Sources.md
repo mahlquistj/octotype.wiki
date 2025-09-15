@@ -8,6 +8,8 @@ and outputs some words for the user to type.
 
 Sources are loaded from `<OCTOTYPE_CONFIG_DIG>/sources/<source>.toml`.
 
+Official maintained sources can be found [in the repo](https://github.com/mahlquistj/octotype/tree/main/sources)
+
 > [!WARNING]
 >
 > Beware when using Sources made by other people. Sources execute commands directly on your PC,
